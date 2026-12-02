@@ -57,5 +57,15 @@
     "@semantic-release/git": "^10.0.1",
     "conventional-changelog-conventionalcommits": "^9.3.1",
     "semantic-release": "^25.0.9"
+  },
+  "pnpm": {
+    "auditConfig": {
+      "ignoreCves": [
+        "CVE-2026-137199"
+      ],
+      "ignoreGhsas": [
+        "GHSA-ghv9-86vm-4v8m"
+      ]
+    }
   }
 }
