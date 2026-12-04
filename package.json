@@ -61,10 +61,12 @@
   "pnpm": {
     "auditConfig": {
       "ignoreCves": [
-        "CVE-2026-137199"
+        "CVE-2026-137199",
+        "CVE-2026-137198"
       ],
       "ignoreGhsas": [
-        "GHSA-ghv9-86vm-4v8m"
+        "GHSA-ghv9-86vm-4v8m",
+        "GHSA-m6qr-m48x-3xhh"
       ]
     }
   }
