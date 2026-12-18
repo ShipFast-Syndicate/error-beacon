@@ -57,5 +57,10 @@
     "@semantic-release/git": "^10.0.1",
     "conventional-changelog-conventionalcommits": "^9.3.1",
     "semantic-release": "^25.0.9"
+  },
+  "pnpm": {
+    "overrides": {
+      "cross-spawn@>=7.0.0 <7.1.0": "^7.1.2"
+    }
   }
 }
