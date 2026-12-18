@@ -1,6 +1,6 @@
 {
   "name": "@alphabros/error-beacon",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "First-party production error beacon (ADR-0058): one scrub function, one payload schema, reporters and a Loki forwarder shared by every Studio app.",
   "type": "module",
   "license": "MIT",
